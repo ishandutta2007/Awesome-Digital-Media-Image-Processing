@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Adobe DNG Converter & Camera Raw](https://adobe.com)**  
-
-  Industry-standard utility and RAW processing engine converting camera-specific proprietary RAW files into the universal archival Digital Negative (DNG) format.
-
-
-
-- **[Adobe Creative Cloud (Photoshop, Lightroom & Illustrator)](https://adobe.com)**  
-
-  Flagship commercial creative suite offering industry-benchmark raster photo manipulation, non-destructive RAW catalog editing, vector illustration, and generative AI tools.
-
-
-
-- **[Cloudinary](https://cloudinary.com)**  
-
-  Programmable media management and image CDN platform automating on-the-fly resizing, cropping, format conversion (AVIF/WebP), generative AI transformations, and global delivery.
-
-
-
-- **[Imgix](https://imgix.com)**  
-
-  Real-time image processing and global CDN service optimizing, resizing, and transforming master images via URL query parameters for high-speed web and mobile delivery.
-
-
-
-- **[Canva](https://canva.com)**  
-
-  Cloud-based collaborative graphic design platform empowering teams to create social graphics, presentations, marketing collateral, and quick photo edits with AI-assisted templates.
-
-
-
-- **[Figma](https://figma.com)**  
-
-  Multiplayer browser-based interface design, vector graphics, and prototyping platform with real-time collaboration, design systems, and developer inspection workflows.
-
-
-
-- **[Photoroom](https://photoroom.com)**  
-
-  AI-powered photo editing and e-commerce product photography SaaS specializing in instant background removal, studio shadow generation, and batch catalog retouching.
-
-
-
-- **[Pixelmator Pro (Apple)](https://pixelmator.com)**  
-
-  Native macOS image editor combining hardware-accelerated Metal rendering, non-destructive color adjustments, RAW editing, vector tools, and ML-driven super-resolution.
-
-
-
-- **[Capture One](https://captureone.com)**  
-
-  Professional tethered shooting and RAW photo editing suite favored by studio and commercial photographers for precision color grading and high-speed batch processing.
-
-
-
-- **[DxO PhotoLab](https://dxo.com)**  
-
-  Advanced RAW photo editing software renowned for AI-powered DeepPRIME denoising, optical lens correction modules, and micro-contrast control.
+| Product | Description | Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Pixelmator Pro (Apple)](https://pixelmator.com)** | Native macOS image editor combining hardware-accelerated Metal rendering, non-destructive color adjustments, RAW editing, vector tools, and ML-driven super-resolution. | $49.99 one-time (Mac App Store) or $12.99/mo ($129/yr) via Apple Creator Studio | 30-day free trial via Apple Creator Studio (auto-renews unless canceled 24h before end) | ~$4.75T Market Cap (Apple Inc.) |
+| **[Adobe Creative Cloud (Photoshop, Lightroom & Illustrator)](https://adobe.com)** | Flagship commercial creative suite offering industry-benchmark raster photo manipulation, non-destructive RAW catalog editing, vector illustration, and generative AI tools. | Starting at $19.99/mo (Photography Plan) or $22.99/mo (Single App, annual billed monthly) | 7-day free trial (full access; credit card required, auto-renews into paid plan) | ~$78B Market Cap (Adobe Inc.) |
+| **[Adobe DNG Converter & Camera Raw](https://adobe.com)** | Industry-standard utility and RAW processing engine converting camera-specific proprietary RAW files into the universal archival Digital Negative (DNG) format. | $0 (Free standalone utility; Camera Raw bundled with Creative Cloud from $19.99/mo) | Free forever (unlimited DNG conversions; Camera Raw requires Creative Cloud after 7-day trial) | ~$78B Market Cap (Adobe Inc.) |
+| **[Canva](https://canva.com)** | Cloud-based collaborative graphic design platform empowering teams to create social graphics, presentations, marketing collateral, and quick photo edits with AI-assisted templates. | Starting at $12/mo ($144/yr) or $18/mo (Canva Pro) | Free forever: 5 GB storage, 1 Brand Kit (3 colors), no Background Remover/Magic Resize, limited AI allowance | ~$27.5B–$42B Valuation |
+| **[Figma](https://figma.com)** | Multiplayer browser-based interface design, vector graphics, and prototyping platform with real-time collaboration, design systems, and developer inspection workflows. | Starting at $16/seat/mo (Full seat, annual) or $20/seat/mo (monthly) | Free forever (Starter): 3 active Design/FigJam/Slides files, 30-day version history, 150 AI credits/day (500/mo cap) | ~$11B–$12B Market Cap |
+| **[Cloudinary](https://cloudinary.com)** | Programmable media management and image CDN platform automating on-the-fly resizing, cropping, format conversion (AVIF/WebP), generative AI transformations, and global delivery. | Starting at $99/mo (Plus plan, 225 credits/mo) | Free forever: 25 credits/mo (1 credit = 1,000 transformations or 1 GB storage/bandwidth), up to 3 users | ~$2B Valuation (~$100M+ ARR) |
+| **[Photoroom](https://photoroom.com)** | AI-powered photo editing and e-commerce product photography SaaS specializing in instant background removal, studio shadow generation, and batch catalog retouching. | Starting at ~$7.50/mo ($90/yr) or $12.99/mo (Pro) | Free forever (non-commercial only): ~100 exports/mo, watermarked/limited resolution; 7-day Pro trial | ~$500M Valuation (~$50M–$94M ARR) |
+| **[Capture One](https://captureone.com)** | Professional tethered shooting and RAW photo editing suite favored by studio and commercial photographers for precision color grading and high-speed batch processing. | Starting at $18/mo (annual, $216/yr) or $28/mo (monthly); $349 perpetual license | 7-day free trial (full access; billing details required, auto-renews, 1 trial per major version) | ~$28M Annual Revenue (€24M) |
+| **[DxO PhotoLab](https://dxo.com)** | Advanced RAW photo editing software renowned for AI-powered DeepPRIME denoising, optical lens correction modules, and micro-contrast control. | Starting at $139 one-time (Essential) or $229 (Elite) | 30-day free trial (full Elite features, no card required, 1 trial per major version) | ~$16.8M Annual Revenue |
+| **[Imgix](https://imgix.com)** | Real-time image processing and global CDN service optimizing, resizing, and transforming master images via URL query parameters for high-speed web and mobile delivery. | Starting at $25/mo (Starter plan) | 30-day free trial with 100 free credits (no card required; expires after 30 days or 100 credits) | ~$10M–$14M Annual Revenue |
 
 
 
