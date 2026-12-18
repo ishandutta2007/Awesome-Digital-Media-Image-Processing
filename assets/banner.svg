@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs (kept behind text) -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;120;160" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="160" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;910;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;200;160" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Floating Pixel/Media Accents (edges only, never overlapping center text) -->
+  <g opacity="0.55">
+    <rect x="65" y="55" width="14" height="14" rx="3" fill="#38bdf8">
+      <animate attributeName="y" values="55;45;55" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="90" y="75" width="10" height="10" rx="2" fill="#ec4899">
+      <animate attributeName="y" values="75;85;75" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1110" y="230" width="16" height="16" rx="3" fill="#a855f7">
+      <animate attributeName="y" values="230;218;230" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1085" y="255" width="10" height="10" rx="2" fill="#38bdf8">
+      <animate attributeName="y" values="255;265;255" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Foreground Title & Subtitle -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="44" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">
+      Awesome Digital Media &amp; Image Processing
+    </text>
+    <text x="600" y="180" font-size="20" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for RAW, CDN, Vector &amp; AI Pipelines
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(600, 232)" font-size="13" font-weight="600">
+      <rect x="-345" y="-16" width="130" height="30" rx="15" fill="rgba(56, 189, 248, 0.15)" stroke="rgba(56, 189, 248, 0.4)"/>
+      <text x="-280" y="4" fill="#7dd3fc">RAW &amp; DNG</text>
+
+      <rect x="-195" y="-16" width="140" height="30" rx="15" fill="rgba(236, 72, 153, 0.15)" stroke="rgba(236, 72, 153, 0.4)"/>
+      <text x="-125" y="4" fill="#f472b6">Image CDNs</text>
+
+      <rect x="-35" y="-16" width="150" height="30" rx="15" fill="rgba(168, 85, 247, 0.15)" stroke="rgba(168, 85, 247, 0.4)"/>
+      <text x="40" y="4" fill="#d8b4fe">Raster &amp; Vector</text>
+
+      <rect x="135" y="-16" width="150" height="30" rx="15" fill="rgba(52, 211, 153, 0.15)" stroke="rgba(52, 211, 153, 0.4)"/>
+      <text x="210" y="4" fill="#6ee7b7">AI &amp; CLI Tools</text>
+    </g>
+  </g>
+</svg>
