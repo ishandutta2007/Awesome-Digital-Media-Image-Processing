@@ -6,7 +6,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Digital-Media-Image-Processing/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Digital-Media-Image-Processing/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Digital-Media-Image-Processing?style=flat-square&color=yellow" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Digital-Media-Image-Processing/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Digital-Media-Image-Processing?style=flat-square&color=yellow" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -60,78 +60,78 @@ The global digital media and image editing software market is estimated at **$1.
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[OpenCV](https://github.com/opencv/opencv)** [![GitHub stars](https://img.shields.io/github/stars/opencv/opencv?style=social&color=white)](https://github.com/opencv/opencv/stargazers)  
+- **[OpenCV](https://github.com/opencv/opencv)** [![GitHub_Stars](https://img.shields.io/github/stars/opencv/opencv?style=social&color=white)](https://github.com/opencv/opencv/stargazers)  
   Industry-standard open-source computer vision and image processing library offering thousands of optimized C++/Python algorithms for filtering, segmentation, stitching, and feature detection.
 
-- **[Penpot](https://github.com/penpot/penpot)** [![GitHub stars](https://img.shields.io/github/stars/penpot/penpot?style=social&color=white)](https://github.com/penpot/penpot/stargazers)  
+- **[Penpot](https://github.com/penpot/penpot)** [![GitHub_Stars](https://img.shields.io/github/stars/penpot/penpot?style=social&color=white)](https://github.com/penpot/penpot/stargazers)  
   First open-source, web-based design and prototyping platform built on open web standards (SVG, CSS Grid/Flexbox) serving as a self-hostable alternative to Figma.
 
-- **[Upscayl](https://github.com/upscayl/Upscayl)** [![GitHub stars](https://img.shields.io/github/stars/upscayl/Upscayl?style=social&color=white)](https://github.com/upscayl/Upscayl/stargazers)  
+- **[Upscayl](https://github.com/upscayl/Upscayl)** [![GitHub_Stars](https://img.shields.io/github/stars/upscayl/Upscayl?style=social&color=white)](https://github.com/upscayl/Upscayl/stargazers)  
   Free, cross-platform open-source AI image upscaler built on Real-ESRGAN and Vulkan GPU acceleration for sharpening and enlarging low-resolution photos locally.
 
-- **[Sharp (`lovell/sharp`)](https://github.com/lovell/sharp)** [![GitHub stars](https://img.shields.io/github/stars/lovell/sharp?style=social&color=white)](https://github.com/lovell/sharp/stargazers)  
+- **[Sharp (`lovell/sharp`)](https://github.com/lovell/sharp)** [![GitHub_Stars](https://img.shields.io/github/stars/lovell/sharp?style=social&color=white)](https://github.com/lovell/sharp/stargazers)  
   High-performance Node.js image processing library built on `libvips` capable of resizing and converting JPEG, PNG, WebP, AVIF, and TIFF images 4x–5x faster than ImageMagick.
 
-- **[Graphite](https://github.com/GraphiteEditor/Graphite)** [![GitHub stars](https://img.shields.io/github/stars/GraphiteEditor/Graphite?style=social&color=white)](https://github.com/GraphiteEditor/Graphite/stargazers)  
+- **[Graphite](https://github.com/GraphiteEditor/Graphite)** [![GitHub_Stars](https://img.shields.io/github/stars/GraphiteEditor/Graphite?style=social&color=white)](https://github.com/GraphiteEditor/Graphite/stargazers)  
   Next-generation open-source procedural vector and raster graphics editor powered by a node-based non-destructive compositing engine.
 
-- **[rembg](https://github.com/danielgatis/rembg)** [![GitHub stars](https://img.shields.io/github/stars/danielgatis/rembg?style=social&color=white)](https://github.com/danielgatis/rembg/stargazers)  
+- **[rembg](https://github.com/danielgatis/rembg)** [![GitHub_Stars](https://img.shields.io/github/stars/danielgatis/rembg?style=social&color=white)](https://github.com/danielgatis/rembg/stargazers)  
   Popular open-source AI background removal CLI, Python library, and HTTP server powered by U2-Net, BiRefNet, and SAM models (open-source Photoroom alternative).
 
-- **[ImageMagick](https://github.com/ImageMagick/ImageMagick)** [![GitHub stars](https://img.shields.io/github/stars/ImageMagick/ImageMagick?style=social&color=white)](https://github.com/ImageMagick/ImageMagick/stargazers)  
+- **[ImageMagick](https://github.com/ImageMagick/ImageMagick)** [![GitHub_Stars](https://img.shields.io/github/stars/ImageMagick/ImageMagick?style=social&color=white)](https://github.com/ImageMagick/ImageMagick/stargazers)  
   Ubiquitous, battle-tested open-source CLI and library suite for reading, converting, compositing, and transforming over 200 raster and vector image formats.
 
-- **[ImageGlass](https://github.com/d2phap/ImageGlass)** [![GitHub stars](https://img.shields.io/github/stars/d2phap/ImageGlass?style=social&color=white)](https://github.com/d2phap/ImageGlass/stargazers)  
+- **[ImageGlass](https://github.com/d2phap/ImageGlass)** [![GitHub_Stars](https://img.shields.io/github/stars/d2phap/ImageGlass?style=social&color=white)](https://github.com/d2phap/ImageGlass/stargazers)  
   Lightweight, versatile open-source image viewer for Windows supporting 80+ formats including WebP, AVIF, HEIC, SVG, and RAW.
 
-- **[Pillow (PIL Fork)](https://github.com/python-pillow/Pillow)** [![GitHub stars](https://img.shields.io/github/stars/python-pillow/Pillow?style=social&color=white)](https://github.com/python-pillow/Pillow/stargazers)  
+- **[Pillow (PIL Fork)](https://github.com/python-pillow/Pillow)** [![GitHub_Stars](https://img.shields.io/github/stars/python-pillow/Pillow?style=social&color=white)](https://github.com/python-pillow/Pillow/stargazers)  
   Foundational open-source Python Imaging Library providing extensive file format support, filtering, geometric transforms, and efficient pixel manipulation.
 
-- **[darktable](https://github.com/darktable-org/darktable)** [![GitHub stars](https://img.shields.io/github/stars/darktable-org/darktable?style=social&color=white)](https://github.com/darktable-org/darktable/stargazers)  
+- **[darktable](https://github.com/darktable-org/darktable)** [![GitHub_Stars](https://img.shields.io/github/stars/darktable-org/darktable?style=social&color=white)](https://github.com/darktable-org/darktable/stargazers)  
   Flagship open-source photography workflow application and non-destructive RAW developer functioning as a virtual lighttable and darkroom for photographers (open-source Lightroom/Capture One alternative).
 
-- **[libvips](https://github.com/libvips/libvips)** [![GitHub stars](https://img.shields.io/github/stars/libvips/libvips?style=social&color=white)](https://github.com/libvips/libvips/stargazers)  
+- **[libvips](https://github.com/libvips/libvips)** [![GitHub_Stars](https://img.shields.io/github/stars/libvips/libvips?style=social&color=white)](https://github.com/libvips/libvips/stargazers)  
   Demand-driven, horizontally threaded open-source image processing library engineered for blazing-fast speed and minimal memory footprint on massive high-resolution images.
 
-- **[imgproxy](https://github.com/imgproxy/imgproxy)** [![GitHub stars](https://img.shields.io/github/stars/imgproxy/imgproxy?style=social&color=white)](https://github.com/imgproxy/imgproxy/stargazers)  
+- **[imgproxy](https://github.com/imgproxy/imgproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/imgproxy/imgproxy?style=social&color=white)](https://github.com/imgproxy/imgproxy/stargazers)  
   Ultra-fast, secure open-source image processing server written in Go and powered by `libvips` for resizing, cropping, watermarking, and converting images on the fly.
 
-- **[Krita](https://github.com/KDE/krita)** [![GitHub stars](https://img.shields.io/github/stars/KDE/krita?style=social&color=white)](https://github.com/KDE/krita/stargazers)  
+- **[Krita](https://github.com/KDE/krita)** [![GitHub_Stars](https://img.shields.io/github/stars/KDE/krita?style=social&color=white)](https://github.com/KDE/krita/stargazers)  
   Professional open-source digital painting and raster illustration suite offering hardware-accelerated brushes, HDR painting, CMYK support, and animation timelines.
 
-- **[Thumbor](https://github.com/thumbor/thumbor)** [![GitHub stars](https://img.shields.io/github/stars/thumbor/thumbor?style=social&color=white)](https://github.com/thumbor/thumbor/stargazers)  
+- **[Thumbor](https://github.com/thumbor/thumbor)** [![GitHub_Stars](https://img.shields.io/github/stars/thumbor/thumbor?style=social&color=white)](https://github.com/thumbor/thumbor/stargazers)  
   Smart open-source imaging service written in Python featuring face/feature-aware smart cropping, WebP/AVIF conversion, filters, and pluggable cloud storage backends.
 
-- **[GIMP (GNU Image Manipulation Program)](https://github.com/GNOME/gimp)** [![GitHub stars](https://img.shields.io/github/stars/GNOME/gimp?style=social&color=white)](https://github.com/GNOME/gimp/stargazers)  
+- **[GIMP (GNU Image Manipulation Program)](https://github.com/GNOME/gimp)** [![GitHub_Stars](https://img.shields.io/github/stars/GNOME/gimp?style=social&color=white)](https://github.com/GNOME/gimp/stargazers)  
   Industry-leading, extensible open-source raster graphics editor for photo retouching, image composition, color management, and Python/Script-Fu batch automation.
 
-- **[mozjpeg](https://github.com/mozilla/mozjpeg)** [![GitHub stars](https://img.shields.io/github/stars/mozilla/mozjpeg?style=social&color=white)](https://github.com/mozilla/mozjpeg/stargazers)  
+- **[mozjpeg](https://github.com/mozilla/mozjpeg)** [![GitHub_Stars](https://img.shields.io/github/stars/mozilla/mozjpeg?style=social&color=white)](https://github.com/mozilla/mozjpeg/stargazers)  
   High-efficiency open-source JPEG encoder by Mozilla that reduces file sizes for web performance without sacrificing visual quality.
 
-- **[ExifTool](https://github.com/exiftool/exiftool)** [![GitHub stars](https://img.shields.io/github/stars/exiftool/exiftool?style=social&color=white)](https://github.com/exiftool/exiftool/stargazers)  
+- **[ExifTool](https://github.com/exiftool/exiftool)** [![GitHub_Stars](https://img.shields.io/github/stars/exiftool/exiftool?style=social&color=white)](https://github.com/exiftool/exiftool/stargazers)  
   Definitive open-source command-line utility and Perl library for reading, writing, stripping, and editing EXIF, IPTC, XMP, and RAW/DNG metadata across media files.
 
-- **[oxipng](https://github.com/shssoichiro/oxipng)** [![GitHub stars](https://img.shields.io/github/stars/shssoichiro/oxipng?style=social&color=white)](https://github.com/shssoichiro/oxipng/stargazers)  
+- **[oxipng](https://github.com/shssoichiro/oxipng)** [![GitHub_Stars](https://img.shields.io/github/stars/shssoichiro/oxipng?style=social&color=white)](https://github.com/shssoichiro/oxipng/stargazers)  
   Multithreaded, lossless PNG optimizer written in Rust for squeezing maximum web performance out of PNG assets.
 
-- **[RawTherapee](https://github.com/Beep6581/RawTherapee)** [![GitHub stars](https://img.shields.io/github/stars/Beep6581/RawTherapee?style=social&color=white)](https://github.com/Beep6581/RawTherapee/stargazers)  
+- **[RawTherapee](https://github.com/Beep6581/RawTherapee)** [![GitHub_Stars](https://img.shields.io/github/stars/Beep6581/RawTherapee?style=social&color=white)](https://github.com/Beep6581/RawTherapee/stargazers)  
   Powerful, cross-platform open-source RAW image processing system featuring advanced demosaicing algorithms, film simulation, wavelet decomposition, and 32-bit floating-point color precision.
 
-- **[libjxl (JPEG XL Reference Implementation)](https://github.com/libjxl/libjxl)** [![GitHub stars](https://img.shields.io/github/stars/libjxl/libjxl?style=social&color=white)](https://github.com/libjxl/libjxl/stargazers)  
+- **[libjxl (JPEG XL Reference Implementation)](https://github.com/libjxl/libjxl)** [![GitHub_Stars](https://img.shields.io/github/stars/libjxl/libjxl?style=social&color=white)](https://github.com/libjxl/libjxl/stargazers)  
   Next-generation open-source image codec offering lossless JPEG transcoding, wide color gamut, HDR, and superior compression.
 
-- **[OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO)** [![GitHub stars](https://img.shields.io/github/stars/AcademySoftwareFoundation/OpenImageIO?style=social&color=white)](https://github.com/AcademySoftwareFoundation/OpenImageIO/stargazers)  
+- **[OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO)** [![GitHub_Stars](https://img.shields.io/github/stars/AcademySoftwareFoundation/OpenImageIO?style=social&color=white)](https://github.com/AcademySoftwareFoundation/OpenImageIO/stargazers)  
   Academy Software Foundation open-source library for reading, writing, and processing high-dynamic-range VFX and cinema image formats (OpenEXR, DPX, TIFF).
 
-- **[libavif](https://github.com/AOMediaCodec/libavif)** [![GitHub stars](https://img.shields.io/github/stars/AOMediaCodec/libavif?style=social&color=white)](https://github.com/AOMediaCodec/libavif/stargazers)  
+- **[libavif](https://github.com/AOMediaCodec/libavif)** [![GitHub_Stars](https://img.shields.io/github/stars/AOMediaCodec/libavif?style=social&color=white)](https://github.com/AOMediaCodec/libavif/stargazers)  
   Portable open-source C implementation of the AV1 Image File Format (AVIF) for modern web image optimization.
 
-- **[LibRaw](https://github.com/LibRaw/LibRaw)** [![GitHub stars](https://img.shields.io/github/stars/LibRaw/LibRaw?style=social&color=white)](https://github.com/LibRaw/LibRaw/stargazers)  
+- **[LibRaw](https://github.com/LibRaw/LibRaw)** [![GitHub_Stars](https://img.shields.io/github/stars/LibRaw/LibRaw?style=social&color=white)](https://github.com/LibRaw/LibRaw/stargazers)  
   Open-source C++ library for reading and decoding proprietary RAW files from digital cameras (used under the hood by darktable, DigiKam, and RawTherapee).
 
-- **[DigiKam](https://github.com/KDE/digikam)** [![GitHub stars](https://img.shields.io/github/stars/KDE/digikam?style=social&color=white)](https://github.com/KDE/digikam/stargazers)  
+- **[DigiKam](https://github.com/KDE/digikam)** [![GitHub_Stars](https://img.shields.io/github/stars/KDE/digikam?style=social&color=white)](https://github.com/KDE/digikam/stargazers)  
   Professional open-source digital asset management (DAM) and photo cataloging suite capable of organizing hundreds of thousands of RAW/DNG images with facial recognition and geolocation.
 
 ---
